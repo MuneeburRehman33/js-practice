@@ -1,14 +1,23 @@
-let age = 17;
 
-if (age < 13) {
-  console.log("Child");
-} else if (age <= 17) {
-  console.log("Teenager");
-} else if (age <= 64) {
-  console.log("Adult");
-} else {
-  console.log("Senior");
+function checkAge(age) {
+
+    if (age < 13) {
+    console.log("Child");
+    } else if (age <= 17) {
+    console.log("Teenager");
+    } else if (age <= 64) {
+    console.log("Adult");
+    } else {
+    console.log("Senior");
+    }
 }
+checkAge(12);
+checkAge(13);
+checkAge(17);
+checkAge(18);
+checkAge(64);
+checkAge(65);
+
 
 function checkNumber (number) {
     if (number % 2 === 0) {
